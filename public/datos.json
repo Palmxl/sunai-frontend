@@ -1,0 +1,565 @@
+{
+  "version_formato": 1,
+  "generado": "2026-12-14T07:30:00-05:00",
+  "corte_datos": "2026-12-14T07:05:00-05:00",
+  "agentes": [
+    {
+      "nombre": "Buscador",
+      "estado": "en_espera",
+      "detalle": "Próxima búsqueda 2:00 p. m.",
+      "ultima_correcta": "2026-12-14T07:05:00-05:00",
+      "ultima_ejecucion": "2026-12-14T07:05:00-05:00"
+    },
+    {
+      "nombre": "Pliegos",
+      "estado": "bloqueado",
+      "detalle": "SECOP pide captcha: lo debe resolver una persona",
+      "ultima_correcta": "2026-12-13T19:10:00-05:00",
+      "ultima_ejecucion": "2026-12-14T07:20:00-05:00"
+    },
+    {
+      "nombre": "Analizador",
+      "estado": "trabajando",
+      "detalle": "Analizando EJ-SASI-003-2026 (pág. 12 de 40)",
+      "ultima_correcta": "2026-12-13T19:24:00-05:00",
+      "ultima_ejecucion": "2026-12-14T07:25:00-05:00"
+    },
+    {
+      "nombre": "Telegram",
+      "estado": "sin_senal",
+      "detalle": "Sin respuesta desde hace 3 h",
+      "ultima_correcta": "2026-12-14T04:10:00-05:00",
+      "ultima_ejecucion": "2026-12-14T04:10:00-05:00"
+    }
+  ],
+  "errores": [
+    {
+      "fecha": "2026-12-14T07:20:00-05:00",
+      "agente": "Pliegos",
+      "texto": "Captcha en el panel de búsqueda. Esperando intervención humana."
+    },
+    {
+      "fecha": "2026-12-13T22:02:00-05:00",
+      "agente": "Buscador",
+      "texto": "Datos abiertos no trae el enlace de EJ-LP-010-2026 (apunta al login)."
+    }
+  ],
+  "oportunidades": [
+    {
+      "id": "CO1.NTC.0000101",
+      "numero": "EJ-SASI-003-2026",
+      "entidad": "Ministerio de Ejemplo",
+      "objeto": "Renovación de licencias y soporte de la solución de seguridad perimetral.",
+      "modalidad": "Selección abreviada",
+      "linea": "Software",
+      "valor": 980000000,
+      "cierre": "2026-12-16T14:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "PENDIENTE",
+      "motivo": "Excepción de RUP sin acreditar",
+      "decision": "Aprobado",
+      "auditor": "Dirección de proyectos",
+      "prioridad": "Alta",
+      "analizado": true
+    },
+    {
+      "id": "CO1.NTC.0000102",
+      "numero": "EJ-MC-021-2026",
+      "entidad": "Alcaldía de Municipio Uno",
+      "objeto": "Suministro de equipos de cómputo portátiles para la secretaría de planeación.",
+      "modalidad": "Mínima cuantía",
+      "linea": "Suministro",
+      "valor": 85000000,
+      "cierre": "2026-12-17T10:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "ADMISIBLE",
+      "motivo": "Pasa filtros comerciales",
+      "decision": null,
+      "auditor": "Dirección de proyectos",
+      "prioridad": "Media",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000103",
+      "numero": "EJ-MC-034-2026",
+      "entidad": "Instituto Departamental Dos",
+      "objeto": "Desarrollo y soporte de aplicativo web para gestión documental.",
+      "modalidad": "Mínima cuantía",
+      "linea": "Software",
+      "valor": 120000000,
+      "cierre": "2026-12-18T09:00:00-05:00",
+      "cierre_confirmado": false,
+      "estado": "ADMISIBLE",
+      "motivo": "Pasa filtros comerciales",
+      "decision": "Observado",
+      "auditor": "Dirección de proyectos",
+      "prioridad": "Alta",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000104",
+      "numero": "EJ-SAMC-007-2026",
+      "entidad": "Empresa Social del Estado Tres",
+      "objeto": "Adquisición de licenciamiento de ofimática y correo institucional.",
+      "modalidad": "Selección abreviada",
+      "linea": "Software",
+      "valor": 430000000,
+      "cierre": "2026-12-18T15:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "PENDIENTE",
+      "motivo": "Palabra ambigua: \"integración\"",
+      "decision": null,
+      "auditor": "Dirección de proyectos",
+      "prioridad": "Media",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000105",
+      "numero": "EJ-LP-010-2026",
+      "entidad": "Gobernación de Ejemplo",
+      "objeto": "Interventoría a contrato de conectividad rural.",
+      "modalidad": "Licitación pública",
+      "linea": "Servicios",
+      "valor": 1500000000,
+      "cierre": "2026-12-22T11:00:00-05:00",
+      "cierre_confirmado": false,
+      "estado": "EXCLUIDO",
+      "motivo": "Modalidad no autorizada (licitación pública)",
+      "decision": null,
+      "auditor": "—",
+      "prioridad": "—",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000106",
+      "numero": "EJ-MC-045-2026",
+      "entidad": "Secretaría Distrital Cuatro",
+      "objeto": "Mantenimiento preventivo de impresoras y escáneres.",
+      "modalidad": "Mínima cuantía",
+      "linea": "Servicios",
+      "valor": 32000000,
+      "cierre": "2026-12-17T16:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "EXCLUIDO",
+      "motivo": "Valor por debajo de 40 millones",
+      "decision": null,
+      "auditor": "—",
+      "prioridad": "—",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000107",
+      "numero": "EJ-SASI-012-2026",
+      "entidad": "Universidad Pública Cinco",
+      "objeto": "Suministro de servidores y almacenamiento para el centro de datos.",
+      "modalidad": "Selección abreviada",
+      "linea": "Suministro",
+      "valor": 1250000000,
+      "cierre": "2026-12-29T10:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "EXCLUIDO",
+      "motivo": "Cierre fuera de los 5 días hábiles",
+      "decision": null,
+      "auditor": "—",
+      "prioridad": "—",
+      "analizado": false
+    },
+    {
+      "id": "CO1.NTC.0000108",
+      "numero": "EJ-MC-050-2026",
+      "entidad": "Concejo Municipal Seis",
+      "objeto": "Implementación de sistema de votación electrónica para sesiones.",
+      "modalidad": "Mínima cuantía",
+      "linea": "Software",
+      "valor": 64000000,
+      "cierre": "2026-12-16T09:00:00-05:00",
+      "cierre_confirmado": true,
+      "estado": "PENDIENTE",
+      "motivo": "Suministro físico: falta acreditar anticipo",
+      "decision": "Descartado",
+      "auditor": "Dirección de proyectos",
+      "prioridad": "Baja",
+      "analizado": false
+    }
+  ],
+  "carpeta": [
+    {
+      "documento": "Certificado de existencia y representación",
+      "titular": "SUNAI SOLUTIONS SAS",
+      "emisor": "Cámara de Comercio",
+      "expedicion": "2026-11-20",
+      "vigencia": "2026-12-20",
+      "version": 3,
+      "afecta": [
+        "EJ-SASI-003-2026"
+      ]
+    },
+    {
+      "documento": "RUT",
+      "titular": "SUNAI SOLUTIONS SAS",
+      "emisor": "DIAN",
+      "expedicion": "2026-02-10",
+      "vigencia": null,
+      "version": 1,
+      "afecta": []
+    },
+    {
+      "documento": "Certificación de parafiscales",
+      "titular": "SUNAI SOLUTIONS SAS",
+      "emisor": "Revisor fiscal",
+      "expedicion": "2026-12-01",
+      "vigencia": "2026-12-31",
+      "version": 5,
+      "afecta": []
+    },
+    {
+      "documento": "Estados financieros 2025",
+      "titular": "SUNAI SOLUTIONS SAS",
+      "emisor": "Contador",
+      "expedicion": "2026-03-30",
+      "vigencia": "2027-03-31",
+      "version": 1,
+      "afecta": []
+    },
+    {
+      "documento": "Póliza de responsabilidad civil",
+      "titular": "SUNAI SOLUTIONS SAS",
+      "emisor": "Aseguradora de ejemplo",
+      "expedicion": "2025-12-01",
+      "vigencia": "2026-12-01",
+      "version": 2,
+      "afecta": [
+        "EJ-MC-021-2026",
+        "EJ-MC-034-2026"
+      ]
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-14T07:10:00-05:00",
+      "quien": "Dirección de proyectos",
+      "canal": "Telegram",
+      "proceso": "EJ-SASI-003-2026",
+      "accion": "Aprobado",
+      "motivo": "Vale la pena revisar el pliego."
+    },
+    {
+      "fecha": "2026-12-14T07:12:00-05:00",
+      "quien": "Dirección de proyectos",
+      "canal": "Telegram",
+      "proceso": "EJ-MC-034-2026",
+      "accion": "Observado",
+      "motivo": "Confirmar fecha de cierre en SECOP."
+    },
+    {
+      "fecha": "2026-12-14T07:13:00-05:00",
+      "quien": "Dirección de proyectos",
+      "canal": "Telegram",
+      "proceso": "EJ-MC-050-2026",
+      "accion": "Descartado",
+      "motivo": "Exige suministro físico sin anticipo."
+    },
+    {
+      "fecha": "2026-12-13T19:10:00-05:00",
+      "quien": "Agente Pliegos",
+      "canal": "Sistema",
+      "proceso": "EJ-SASI-003-2026",
+      "accion": "Pliego bajado",
+      "motivo": "Fase vigente encontrada en el panel."
+    },
+    {
+      "fecha": "2026-12-13T19:24:00-05:00",
+      "quien": "Analizador",
+      "canal": "Sistema",
+      "proceso": "EJ-SASI-003-2026",
+      "accion": "Análisis listo",
+      "motivo": "68 de 69 citas verificadas."
+    }
+  ],
+  "sistema": {
+    "presupuesto_mes_usd": 50,
+    "gastado_mes_usd": 12.4,
+    "reglas": {
+      "version": "v3 · 2026-12-10",
+      "resumen": [
+        "Colombia, de 40 a 2.000 millones COP.",
+        "Solo mínima cuantía y selección abreviada.",
+        "Cierre en los 5 días hábiles siguientes (sin festivos).",
+        "Software: sin anticipo exigido. Suministro físico: anticipo acreditado.",
+        "Sin RUP, una selección abreviada queda pendiente, nunca habilitada."
+      ]
+    },
+    "horarios": [
+      {
+        "agente": "Buscador",
+        "cuando": "7:00 a. m. y 2:00 p. m., lunes a sábado"
+      },
+      {
+        "agente": "Pliegos",
+        "cuando": "Al aprobar un proceso (requiere sesión humana)"
+      },
+      {
+        "agente": "Analizador",
+        "cuando": "Al bajar un pliego definitivo"
+      }
+    ],
+    "conectores": [
+      {
+        "nombre": "SECOP datos abiertos",
+        "estado": "ok"
+      },
+      {
+        "nombre": "Portal SECOP (sesión)",
+        "estado": "bloqueado"
+      },
+      {
+        "nombre": "API de Anthropic",
+        "estado": "ok"
+      },
+      {
+        "nombre": "Telegram",
+        "estado": "sin_senal"
+      }
+    ],
+    "usuarios": [
+      {
+        "rol": "Propietario"
+      },
+      {
+        "rol": "Director de proyectos"
+      },
+      {
+        "rol": "Programador"
+      }
+    ]
+  },
+  "expedientes": [
+    {
+      "id": "CO1.NTC.0000101",
+      "fase_anterior": "CO1.NTC.0000099",
+      "estado_secop": "Presentación de oferta",
+      "suscrito": true,
+      "cronograma": [
+        {
+          "hito": "Publicación del pliego definitivo",
+          "fecha": "2026-12-07T08:00:00-05:00"
+        },
+        {
+          "hito": "Plazo para observaciones",
+          "fecha": "2026-12-10T17:00:00-05:00"
+        },
+        {
+          "hito": "Cierre de recepción de ofertas",
+          "fecha": "2026-12-16T14:00:00-05:00"
+        },
+        {
+          "hito": "Subasta",
+          "fecha": "2026-12-18T10:00:00-05:00"
+        }
+      ],
+      "documentos": [
+        {
+          "nombre": "Pliego definitivo.pdf",
+          "tipo": "Pliego",
+          "version": 1,
+          "paginas": 36,
+          "leidas": 36,
+          "ocr_pendiente": 0,
+          "hash": "a3f9…7c21",
+          "bajado": true,
+          "analizado": true
+        },
+        {
+          "nombre": "Estudios previos.pdf",
+          "tipo": "Estudio previo",
+          "version": 1,
+          "paginas": 22,
+          "leidas": 0,
+          "ocr_pendiente": 0,
+          "hash": "—",
+          "bajado": false,
+          "analizado": false
+        },
+        {
+          "nombre": "Anexos.zip",
+          "tipo": "Anexos",
+          "version": 1,
+          "paginas": null,
+          "leidas": 0,
+          "ocr_pendiente": 0,
+          "hash": "—",
+          "bajado": false,
+          "analizado": false
+        },
+        {
+          "nombre": "Adenda 1.pdf",
+          "tipo": "Adenda",
+          "version": 1,
+          "paginas": 3,
+          "leidas": 3,
+          "ocr_pendiente": 0,
+          "hash": "5be0…19aa",
+          "bajado": true,
+          "analizado": false
+        },
+        {
+          "nombre": "Proyecto de pliego.pdf",
+          "tipo": "Fase anterior",
+          "version": 1,
+          "paginas": 34,
+          "leidas": 0,
+          "ocr_pendiente": 0,
+          "hash": "—",
+          "bajado": false,
+          "analizado": false
+        }
+      ],
+      "analisis": {
+        "fecha": "2026-12-13T19:24:00-05:00",
+        "modelo": "claude-opus-5-5",
+        "costo_usd": 0.65,
+        "citas": {
+          "verificadas": 68,
+          "total": 69
+        },
+        "resumen": "Subasta inversa para renovar licencias y soporte de seguridad perimetral. Gana el menor precio entre los habilitados. Exige RUP en firme antes de la subasta.",
+        "alertas": [
+          "RUP en firme obligatorio: causal de rechazo si no está en firme al inicio de la subasta.",
+          "Plazo de ejecución de 10 días calendario.",
+          "La experiencia y los indicadores financieros están en el estudio previo, que no se analizó.",
+          "Una adenda sin analizar puede cambiar los requisitos."
+        ],
+        "juridico": [
+          {
+            "req": "Inscripción en el RUP",
+            "exigencia": "RUP en firme a la fecha de la subasta",
+            "pagina": "p. 4, num. 1.2",
+            "cita": "inscritas, calificadas y clasificadas, en el Registro Único de Proponentes",
+            "verificada": true,
+            "formato": "Certificado",
+            "firmante": "Cámara de Comercio",
+            "evidencia": "—",
+            "estado": "NO_CUMPLE",
+            "explicacion": "SUNAI no tiene RUP.",
+            "responsable": "Dirección de proyectos",
+            "accion": "Descartar o buscar consorcio"
+          },
+          {
+            "req": "Garantía de seriedad",
+            "exigencia": "10 % del presupuesto, vigencia 3 meses",
+            "pagina": "p. 14, num. 4.1",
+            "cita": "garantía de seriedad de la oferta",
+            "verificada": true,
+            "formato": "Póliza",
+            "firmante": "Aseguradora",
+            "evidencia": "—",
+            "estado": "FALTA_DOCUMENTO",
+            "explicacion": "Se expide al presentar.",
+            "responsable": "Equipo técnico",
+            "accion": "Cotizar póliza"
+          },
+          {
+            "req": "Certificado de existencia y representación",
+            "exigencia": "Expedición no mayor a 30 días",
+            "pagina": "p. 5, num. 1.3",
+            "cita": "certificado de existencia y representación legal",
+            "verificada": true,
+            "formato": "Certificado",
+            "firmante": "Cámara de Comercio",
+            "evidencia": "Cámara de comercio (2026-11-20)",
+            "estado": "REQUIERE_ACTUALIZACION",
+            "explicacion": "El de la carpeta tiene 24 días; vence antes del cierre.",
+            "responsable": "Dirección de proyectos",
+            "accion": "Pedir uno nuevo"
+          },
+          {
+            "req": "Parafiscales",
+            "exigencia": "Certificación de los últimos 6 meses",
+            "pagina": "p. 6, num. 1.5",
+            "cita": "pago de aportes al sistema de seguridad social",
+            "verificada": true,
+            "formato": "Certificación",
+            "firmante": "Revisor fiscal",
+            "evidencia": "Certificación parafiscales (2026-12-01)",
+            "estado": "ACREDITADO",
+            "explicacion": "Vigente.",
+            "responsable": "—",
+            "accion": "—"
+          },
+          {
+            "req": "Poder autenticado",
+            "exigencia": "Solo si firma apoderado",
+            "pagina": "p. 30, causal 21",
+            "cita": "poder debidamente autenticado",
+            "verificada": false,
+            "formato": "Poder",
+            "firmante": "Notaría",
+            "evidencia": "—",
+            "estado": "NO_APLICA",
+            "explicacion": "Firma el representante legal.",
+            "responsable": "—",
+            "accion": "—"
+          },
+          {
+            "req": "Experiencia del proponente",
+            "exigencia": "Remite al estudio previo",
+            "pagina": "p. 20",
+            "cita": "experiencia del proponente y la capacidad técnica",
+            "verificada": false,
+            "formato": "—",
+            "firmante": "—",
+            "evidencia": "—",
+            "estado": "PENDIENTE_VERIFICACION",
+            "explicacion": "El estudio previo no se ha analizado.",
+            "responsable": "Dirección de proyectos",
+            "accion": "Revisar estudio previo"
+          }
+        ],
+        "tecnico": [
+          {
+            "req": "Licenciamiento del firewall",
+            "exigencia": "Renovación por 2 años",
+            "pagina": "p. 10",
+            "cita": "vigencia del licenciamiento, soporte y garantía",
+            "verificada": true,
+            "formato": "Certificado del fabricante",
+            "firmante": "Fabricante",
+            "evidencia": "—",
+            "estado": "PENDIENTE_VERIFICACION",
+            "explicacion": "Falta confirmar si exige ser canal autorizado.",
+            "responsable": "Equipo técnico",
+            "accion": "Revisar anexo técnico"
+          },
+          {
+            "req": "Instalación y configuración",
+            "exigencia": "Dentro del plazo de ejecución",
+            "pagina": "p. 11",
+            "cita": "configuración, parametrización e interoperabilidad",
+            "verificada": true,
+            "formato": "—",
+            "firmante": "—",
+            "evidencia": "Hoja de vida ingeniero (2026-10-02)",
+            "estado": "ACREDITADO",
+            "explicacion": "Personal disponible.",
+            "responsable": "—",
+            "accion": "—"
+          },
+          {
+            "req": "Soporte 7x24",
+            "exigencia": "Tiempo de respuesta de 4 horas",
+            "pagina": "p. 12",
+            "cita": "soporte técnico 7x24",
+            "verificada": true,
+            "formato": "Carta de compromiso",
+            "firmante": "Representante legal",
+            "evidencia": "—",
+            "estado": "FALTA_DOCUMENTO",
+            "explicacion": "Se redacta con la oferta.",
+            "responsable": "Equipo técnico",
+            "accion": "Redactar carta"
+          }
+        ]
+      }
+    }
+  ]
+}
