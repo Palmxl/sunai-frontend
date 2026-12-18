@@ -25,6 +25,9 @@ const MENU: [string, NombreIcono, string][] = [
 // Más de un día sin datos nuevos: se avisa en vez de mostrarlos como actuales.
 const HORAS_VIEJOS = 24;
 
+// Lo pone el workflow de GitHub Pages. En local no aparece.
+const VISTA_PREVIA = import.meta.env.VITE_VISTA_PREVIA as string | undefined;
+
 function Marca() {
   return (
     <Link className="marca" to="/">
@@ -114,6 +117,12 @@ export default function App() {
 
           <main id="contenido" ref={principal} tabIndex={-1}>
             <div className="vista" key={pathname}>
+              {VISTA_PREVIA && (
+                <div className="aviso" role="note">
+                  <Icono n="alerta" />
+                  <span>{VISTA_PREVIA}</span>
+                </div>
+              )}
               {horas > HORAS_VIEJOS && (
                 <div className="aviso rojo" role="alert">
                   <Icono n="alerta" />
